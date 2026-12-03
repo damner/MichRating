@@ -1,0 +1,20 @@
+{
+  "name": "michrating",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @michrating/web",
+    "build": "npm run build -w @michrating/web",
+    "preview": "npm run preview -w @michrating/web",
+    "test": "npm run test -w @michrating/domain",
+    "typecheck": "npm run typecheck -w @michrating/domain && npm run typecheck -w @michrating/web",
+    "seed": "node scripts/generate-seed.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
