@@ -5,3 +5,4 @@ dist/
 *.local
 .scratch/screenshots/
 .scratch/chrome-profile/
+.scratch/home/

@@ -1,6 +1,6 @@
 # 05 — Экраны просмотра
 
-Status: ready-for-agent
+Status: done
 
 ## Что сделать
 

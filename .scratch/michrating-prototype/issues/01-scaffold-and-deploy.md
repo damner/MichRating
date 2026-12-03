@@ -1,6 +1,6 @@
 # 01 — Каркас репозитория и деплой на GitHub Pages
 
-Status: ready-for-agent
+Status: done
 
 ## Что сделать
 

@@ -1,6 +1,6 @@
 # 04 — Хранение в браузере
 
-Status: ready-for-agent
+Status: done
 
 ## Что сделать
 

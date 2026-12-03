@@ -1,6 +1,6 @@
 # 02 — Движок рейтинга ЛАБ
 
-Status: ready-for-agent
+Status: done
 
 ## Что сделать
 

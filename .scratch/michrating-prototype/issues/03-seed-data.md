@@ -1,6 +1,6 @@
 # 03 — Демо-данные
 
-Status: ready-for-agent
+Status: done
 
 ## Что сделать
 

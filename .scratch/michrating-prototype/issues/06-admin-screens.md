@@ -1,6 +1,6 @@
 # 06 — Админка
 
-Status: ready-for-agent
+Status: done
 
 ## Что сделать
 
