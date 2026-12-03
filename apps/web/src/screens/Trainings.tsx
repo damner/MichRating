@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { formatDate } from "@michrating/domain";
 import { useApp } from "../app-context";
-import { buttonGhost, buttonPrimary, Card, inputClass, labelClass, PageTitle, SilentBadge } from "../components/ui";
+import { buttonGhost, buttonPrimary, Card, inputClass, labelClass, PageTitle, plural } from "../components/ui";
 import { href } from "../router";
 
 function TrainingForm({ onDone }: { onDone: () => void }) {
@@ -69,7 +69,7 @@ export function TrainingsScreen() {
         <PageTitle
           eyebrow="MichSport:Среда"
           title="Тренировки"
-          description="Все встречи вечера считаются от рейтингов на его начало, затем дельты применяются разом."
+          description="Все игры вечера считаются от рейтингов на его начало, затем дельты применяются разом."
         />
         {isAdmin && !creating ? (
           <button type="button" className={buttonPrimary} onClick={() => setCreating(true)}>
@@ -97,12 +97,8 @@ export function TrainingsScreen() {
             <div>
               <div className="font-medium">{formatDate(training.date)}</div>
               <div className="mt-0.5 text-xs text-slate-500">
-                {training.matches} встреч · {training.progress.length} игроков
-                {training.silentMatches > 0 ? (
-                  <span className="ml-2 inline-flex items-center gap-1">
-                    <SilentBadge /> {training.silentMatches}
-                  </span>
-                ) : null}
+                {training.matches} {plural(training.matches, "игра", "игры", "игр")} ·{" "}
+                {training.progress.length} {plural(training.progress.length, "игрок", "игрока", "игроков")}
               </div>
             </div>
             <span className="text-sm text-slate-400">→</span>

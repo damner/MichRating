@@ -2,7 +2,7 @@ import { useState } from "react";
 import { formatDate } from "@michrating/domain";
 import { useApp } from "../app-context";
 import { MatchForm } from "../components/MatchForm";
-import { buttonDanger, buttonGhost, buttonPrimary, buttonSmall, Card, Delta, PageTitle, SilentBadge } from "../components/ui";
+import { buttonDanger, buttonGhost, buttonPrimary, buttonSmall, Card, Delta, PageTitle, plural } from "../components/ui";
 import { href } from "../router";
 
 export function TrainingScreen({ id }: { id: string }) {
@@ -22,18 +22,17 @@ export function TrainingScreen({ id }: { id: string }) {
     );
   }
 
-  const result = table.trainings.find((item) => item.trainingId === id);
   const matches = data.matches.filter((match) => match.trainingId === id);
   const names = new Map(data.players.map((player) => [player.id, player.name]));
   const isAdmin = role === "admin";
 
   function removeMatch(matchId: string) {
-    if (!confirm("Удалить встречу? Рейтинг пересчитается.")) return;
+    if (!confirm("Удалить игру? Рейтинг пересчитается.")) return;
     update((prev) => ({ ...prev, matches: prev.matches.filter((match) => match.id !== matchId) }));
   }
 
   function removeTraining() {
-    if (!confirm("Удалить тренировку вместе со всеми встречами?")) return;
+    if (!confirm("Удалить тренировку вместе со всеми играми?")) return;
     update((prev) => ({
       ...prev,
       trainings: prev.trainings.filter((item) => item.id !== id),
@@ -52,15 +51,13 @@ export function TrainingScreen({ id }: { id: string }) {
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">{formatDate(training.date)}</h1>
           <p className="mt-1 text-sm text-slate-500">
-            {matches.length} встреч
-            {result && result.silentMatches > 0 ? ` · ${result.silentMatches} вхолостую` : ""} ·
-            счёт указан в пользу победителей
+            {matches.length} {plural(matches.length, "игра", "игры", "игр")} · счёт указан в пользу победителей
           </p>
         </div>
         {isAdmin ? (
           <div className="flex items-center gap-1">
             <button type="button" className={buttonPrimary} onClick={() => setAdding(true)}>
-              Добавить встречу
+              Добавить игру
             </button>
             <button type="button" className={buttonDanger} onClick={removeTraining}>
               Удалить тренировку
@@ -97,9 +94,7 @@ export function TrainingScreen({ id }: { id: string }) {
                       >
                         {match.sideA.map((playerId) => names.get(playerId)).join(" / ")}
                       </span>
-                      {delta?.silent ? null : (
-                        <Delta value={delta?.byPlayer[match.sideA[0]] ?? 0} className="text-xs" />
-                      )}
+                      <Delta value={delta?.byPlayer[match.sideA[0]] ?? 0} className="text-xs" />
                     </div>
                     <div className="flex items-baseline justify-between gap-3">
                       <span
@@ -109,13 +104,10 @@ export function TrainingScreen({ id }: { id: string }) {
                       >
                         {match.sideB.map((playerId) => names.get(playerId)).join(" / ")}
                       </span>
-                      {delta?.silent ? null : (
-                        <Delta value={delta?.byPlayer[match.sideB[0]] ?? 0} className="text-xs" />
-                      )}
+                      <Delta value={delta?.byPlayer[match.sideB[0]] ?? 0} className="text-xs" />
                     </div>
                     <div className="mt-1 flex items-center gap-2 text-xs text-slate-400">
                       <span className="tabular-nums">{match.score ?? "без счёта"}</span>
-                      {delta?.silent ? <SilentBadge /> : null}
                     </div>
                   </div>
 

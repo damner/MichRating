@@ -107,6 +107,7 @@ export function compute(
         matches: 0,
         wins: 0,
         losses: 0,
+        trainings: 0,
         lastDelta: 0,
         lastTrainingId: null,
         history: [],
@@ -187,6 +188,7 @@ export function compute(
         standing.matches += counter.matches;
         standing.wins += counter.wins;
         standing.losses += counter.losses;
+        standing.trainings += 1;
         standing.lastDelta = after - before;
         standing.lastTrainingId = training.id;
         standing.history.push({

@@ -1,9 +1,7 @@
-import { useRef } from "react";
 import type { ReactNode } from "react";
-import { exportData, parseImportedData } from "../storage";
 import { useApp } from "../app-context";
 import { href, useRoute } from "../router";
-import { buttonGhost, buttonSmall, cx } from "./ui";
+import { cx } from "./ui";
 
 const navItems = [
   { key: "rating", title: "Рейтинг", to: href() },
@@ -11,32 +9,11 @@ const navItems = [
 ] as const;
 
 export function Layout({ children }: { children: ReactNode }) {
-  const { data, role, setRole, replace, reset } = useApp();
+  const { role, setRole, reset } = useApp();
   const route = useRoute();
-  const fileInput = useRef<HTMLInputElement>(null);
 
-  const activeNav = route.name === "training" ? "trainings" : route.name === "player" ? "rating" : route.name;
-
-  function handleExport() {
-    const blob = new Blob([exportData(data)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `michrating-${new Date().toISOString().slice(0, 10)}.json`;
-    link.click();
-    URL.revokeObjectURL(url);
-  }
-
-  async function handleImport(file: File | undefined) {
-    if (!file) return;
-    try {
-      replace(parseImportedData(await file.text()));
-    } catch (error) {
-      alert(error instanceof Error ? error.message : "Не удалось прочитать файл");
-    } finally {
-      if (fileInput.current) fileInput.current.value = "";
-    }
-  }
+  const activeNav =
+    route.name === "training" ? "trainings" : route.name === "player" ? "rating" : route.name;
 
   function handleReset() {
     if (confirm("Сбросить все данные к демо-снимку? Правки пропадут.")) {
@@ -109,24 +86,13 @@ export function Layout({ children }: { children: ReactNode }) {
               </button>
             </div>
 
-            <div className="flex items-center gap-0.5">
-              <button type="button" className={buttonSmall} onClick={handleExport}>
-                Экспорт
-              </button>
-              <button type="button" className={buttonSmall} onClick={() => fileInput.current?.click()}>
-                Импорт
-              </button>
-              <button type="button" className={cx(buttonSmall, "text-slate-400")} onClick={handleReset}>
-                Сброс
-              </button>
-              <input
-                ref={fileInput}
-                type="file"
-                accept="application/json"
-                className="hidden"
-                onChange={(event) => void handleImport(event.target.files?.[0])}
-              />
-            </div>
+            <button
+              type="button"
+              onClick={handleReset}
+              className="rounded-md px-2 py-1 text-xs font-medium text-slate-400 transition hover:bg-slate-100 hover:text-slate-700"
+            >
+              Сброс
+            </button>
           </div>
         </div>
       </header>
@@ -134,12 +100,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <main className="mx-auto max-w-5xl px-4 py-6 sm:py-10">{children}</main>
 
       <footer className="mx-auto max-w-5xl px-4 pb-10 text-xs text-slate-400">
-        <p>
-          Демо: данные хранятся в этом браузере, правки видны только вам.{" "}
-          <button type="button" className={cx(buttonGhost, "px-0 py-0 text-xs")} onClick={handleExport}>
-            Выгрузить JSON
-          </button>
-        </p>
+        Демо: данные хранятся в этом браузере, правки видны только вам.
       </footer>
     </div>
   );

@@ -25,7 +25,6 @@ export default function App() {
       role,
       setRole,
       update: (updater: (prev: AppData) => AppData) => setData((prev) => saveData(updater(prev))),
-      replace: (next: AppData) => setData(saveData(next)),
       reset: () => setData(resetData()),
     }),
     [data, table, role],

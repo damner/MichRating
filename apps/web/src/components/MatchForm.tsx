@@ -125,15 +125,7 @@ export function MatchForm({ trainingId, existing, onDone }: MatchFormProps) {
               Пара A {Math.round(preview.pairRatingA)} · Пара B {Math.round(preview.pairRatingB)}
             </span>
             <span className="text-slate-400">·</span>
-            {preview.silent ? (
-              <span className="font-medium text-amber-700">
-                разница ≥ 100 — встреча не изменит рейтинг
-              </span>
-            ) : (
-              <span className="font-medium text-slate-700">
-                дельта ±{preview.delta.toFixed(1)}
-              </span>
-            )}
+            <span className="font-medium text-slate-700">дельта ±{preview.delta.toFixed(1)}</span>
           </>
         ) : (
           <span className="text-slate-400">

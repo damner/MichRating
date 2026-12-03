@@ -10,7 +10,6 @@ export interface AppContextValue {
   role: Role;
   setRole: (role: Role) => void;
   update: (updater: (data: AppData) => AppData) => void;
-  replace: (data: AppData) => void;
   reset: () => void;
 }
 

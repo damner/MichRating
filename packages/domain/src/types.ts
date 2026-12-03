@@ -70,6 +70,8 @@ export interface PlayerStanding {
   matches: number;
   wins: number;
   losses: number;
+  /** Сколько тренировок игрок провёл хотя бы одну встречу. */
+  trainings: number;
   lastDelta: number;
   lastTrainingId: TrainingId | null;
   history: PlayerHistoryPoint[];

@@ -23,10 +23,10 @@ const roster: Array<{ name: string; rating: number }> = [
 
 const DATES = ["2026-11-11", "2026-11-18", "2026-11-25", "2026-12-02"];
 const WINDOWS = [0, 2, 4, 1];
-const PLAYERS_PER_TRAINING = 12;
-const ROUND_ROBIN_PAIRS = 6;
+const PLAYERS_PER_TRAINING = 14;
+const ROUND_ROBIN_PAIRS = 7;
 const SEED = 20261203;
-const SEED_VERSION = "2026-12-03.1";
+const SEED_VERSION = "2026-12-03.2";
 
 function mulberry32(seed: number): () => number {
   let state = seed;

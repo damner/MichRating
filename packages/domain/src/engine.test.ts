@@ -190,6 +190,8 @@ describe("расчёт тренировки", () => {
     expect(table.players.a1?.history[0]?.rating).toBe(710);
     expect(table.players.a1?.history[1]?.rating).toBe(718);
     expect(table.players.a1?.lastDelta).toBe(8);
+    expect(table.players.a1?.trainings).toBe(2);
+    expect(table.players.a1?.matches).toBe(2);
     expect(table.players.a1?.lastTrainingId).toBe("t2");
   });
 

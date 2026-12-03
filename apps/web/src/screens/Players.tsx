@@ -115,7 +115,7 @@ export function PlayersScreen() {
       (match) => match.sideA.includes(player.id) || match.sideB.includes(player.id),
     );
     if (played) {
-      alert("У игрока есть встречи. Вместо удаления выключите активность.");
+      alert("У игрока есть игры. Вместо удаления выключите активность.");
       return;
     }
     if (!confirm(`Удалить игрока ${player.name}?`)) return;
@@ -127,7 +127,7 @@ export function PlayersScreen() {
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
         <PageTitle
           title="Игроки"
-          description="Стартовый рейтинг — оценка уровня до первой встречи. Его изменение пересчитывает всю историю."
+          description="Стартовый рейтинг — оценка уровня до первой игры. Его изменение пересчитывает всю историю."
         />
         {!creating ? (
           <button type="button" className={buttonPrimary} onClick={() => setCreating(true)}>
@@ -164,7 +164,7 @@ export function PlayersScreen() {
                     </div>
                     <div className="mt-0.5 text-xs text-slate-500">
                       старт {Math.round(player.startRating)} · сейчас{" "}
-                      {Math.round(standing?.rating ?? player.startRating)} · встреч{" "}
+                      {Math.round(standing?.rating ?? player.startRating)} · игр{" "}
                       {standing?.matches ?? 0}
                     </div>
                   </div>

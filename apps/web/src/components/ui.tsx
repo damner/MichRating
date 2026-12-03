@@ -22,18 +22,20 @@ export const inputClass =
 
 export const labelClass = "mb-1 block text-xs font-medium text-slate-500";
 
+/** Русское склонение: 1 игра, 2 игры, 5 игр. */
+export function plural(count: number, one: string, few: string, many: string): string {
+  const mod10 = count % 10;
+  const mod100 = count % 100;
+  if (mod10 === 1 && mod100 !== 11) return one;
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 10 || mod100 >= 20)) return few;
+  return many;
+}
+
 export function Delta({ value, className }: { value: number; className?: string }) {
   const tone = value > 0 ? "text-emerald-600" : value < 0 ? "text-rose-600" : "text-slate-400";
   return <span className={cx("tabular-nums", tone, className)}>{formatDelta(value)}</span>;
 }
 
-export function SilentBadge() {
-  return (
-    <span className="rounded bg-amber-50 px-1.5 py-0.5 text-[11px] font-medium text-amber-700 ring-1 ring-amber-200">
-      не влияет
-    </span>
-  );
-}
 
 export function Card({ children, className }: { children: ReactNode; className?: string }) {
   return (

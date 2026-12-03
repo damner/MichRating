@@ -76,21 +76,3 @@ export function saveData(data: AppData): AppData {
 export function resetData(): AppData {
   return saveData(fromSeed());
 }
-
-export function parseImportedData(raw: string): AppData {
-  const parsed: unknown = JSON.parse(raw);
-  if (!isAppData(parsed)) {
-    throw new Error("Файл не похож на выгрузку MichRating");
-  }
-  return {
-    schemaVersion: SCHEMA_VERSION,
-    seedVersion: seedData.seedVersion,
-    players: parsed.players,
-    trainings: parsed.trainings,
-    matches: parsed.matches,
-  };
-}
-
-export function exportData(data: AppData): string {
-  return JSON.stringify(data, null, 2);
-}

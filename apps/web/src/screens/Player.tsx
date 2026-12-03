@@ -1,6 +1,6 @@
 import { formatDate, formatShortDate } from "@michrating/domain";
 import { useApp } from "../app-context";
-import { buttonGhost, Card, Delta, PageTitle, SilentBadge } from "../components/ui";
+import { buttonGhost, Card, Delta, PageTitle } from "../components/ui";
 import { href } from "../router";
 
 function Sparkline({ points }: { points: number[] }) {
@@ -84,12 +84,12 @@ export function PlayerScreen({ id }: { id: string }) {
       <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
         <section>
           <div className="mb-2 flex items-baseline justify-between gap-3">
-            <h2 className="text-sm font-semibold text-slate-900">Встречи</h2>
+            <h2 className="text-sm font-semibold text-slate-900">Игры</h2>
             <span className="text-xs text-slate-400">счёт — в пользу победителей</span>
           </div>
           <Card className="divide-y divide-slate-100">
             {ownMatches.length === 0 ? (
-              <p className="px-4 py-6 text-sm text-slate-500">Пока ни одной встречи.</p>
+              <p className="px-4 py-6 text-sm text-slate-500">Пока ни одной игры.</p>
             ) : null}
             {[...ownMatches].reverse().map((match) => {
               const isSideA = match.sideA.includes(player.id);
@@ -115,7 +115,6 @@ export function PlayerScreen({ id }: { id: string }) {
                         {won ? "победа" : "поражение"}
                       </span>
                       {match.score ? <span className="tabular-nums">{match.score}</span> : null}
-                      {delta?.silent ? <SilentBadge /> : null}
                     </div>
                   </div>
                   <Delta value={delta?.byPlayer[player.id] ?? 0} className="text-sm" />
