@@ -84,7 +84,7 @@ export function parseImportedData(raw: string): AppData {
   }
   return {
     schemaVersion: SCHEMA_VERSION,
-    seedVersion: `import:${new Date().toISOString()}`,
+    seedVersion: seedData.seedVersion,
     players: parsed.players,
     trainings: parsed.trainings,
     matches: parsed.matches,

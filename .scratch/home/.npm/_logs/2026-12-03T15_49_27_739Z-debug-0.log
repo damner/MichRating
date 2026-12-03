@@ -1,0 +1,19 @@
+0 verbose cli /Users/d.vinokurov/.local/share/nvm/v26.10.0/bin/node /Users/d.vinokurov/.local/share/nvm/v26.10.0/bin/npm
+1 info using npm@12.2.0
+2 info using node@v26.10.0
+3 silly config load:file:/Users/d.vinokurov/.local/share/nvm/v26.10.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/d.vinokurov/OtherProjects/MichRating/.npmrc
+5 silly config load:file:/Users/d.vinokurov/OtherProjects/MichRating/.scratch/home/.npmrc
+6 silly config load:file:/Users/d.vinokurov/.local/share/nvm/v26.10.0/etc/npmrc
+7 verbose title npm view @playwright/cli version
+8 verbose argv "view" "@playwright/cli" "version" "--json" "--no-update-notifier"
+9 verbose logfile logs-max:10 dir:/Users/d.vinokurov/OtherProjects/MichRating/.scratch/home/.npm/_logs/2026-12-03T15_49_27_739Z-
+10 verbose logfile /Users/d.vinokurov/OtherProjects/MichRating/.scratch/home/.npm/_logs/2026-12-03T15_49_27_739Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET 200 https://registry.npmjs.org/@playwright%2fcli 195ms (cache miss)
+13 verbose cwd /Users/d.vinokurov/OtherProjects/MichRating
+14 verbose os Darwin 27.2.0
+15 verbose node v26.10.0
+16 verbose npm  v12.2.0
+17 verbose exit 0
+18 info ok
