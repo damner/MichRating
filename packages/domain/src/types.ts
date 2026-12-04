@@ -23,7 +23,6 @@ export interface Match {
   sideA: [PlayerId, PlayerId];
   sideB: [PlayerId, PlayerId];
   winner: Side;
-  score?: string;
 }
 
 export interface MatchDelta {

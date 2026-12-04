@@ -51,7 +51,7 @@ export function TrainingScreen({ id }: { id: string }) {
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">{formatDate(training.date)}</h1>
           <p className="mt-1 text-sm text-slate-500">
-            {matches.length} {plural(matches.length, "игра", "игры", "игр")} · счёт указан в пользу победителей
+            {matches.length} {plural(matches.length, "игра", "игры", "игр")}
           </p>
         </div>
         {isAdmin ? (
@@ -105,9 +105,6 @@ export function TrainingScreen({ id }: { id: string }) {
                         {match.sideB.map((playerId) => names.get(playerId)).join(" / ")}
                       </span>
                       <Delta value={delta?.byPlayer[match.sideB[0]] ?? 0} className="text-xs" />
-                    </div>
-                    <div className="mt-1 flex items-center gap-2 text-xs text-slate-400">
-                      <span className="tabular-nums">{match.score ?? "без счёта"}</span>
                     </div>
                   </div>
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "seedVersion": "2026-12-03.2",
+  "seedVersion": "2026-12-04.1",
   "players": [
     {
       "id": "p01",
@@ -133,8 +133,7 @@
         "p10",
         "p08"
       ],
-      "winner": "A",
-      "score": "21-18, 19-21, 21-19"
+      "winner": "A"
     },
     {
       "id": "t1-m2",
@@ -147,8 +146,7 @@
         "p12",
         "p09"
       ],
-      "winner": "B",
-      "score": "21-18, 21-19"
+      "winner": "A"
     },
     {
       "id": "t1-m3",
@@ -161,8 +159,7 @@
         "p04",
         "p07"
       ],
-      "winner": "A",
-      "score": "21-15, 18-21, 21-18"
+      "winner": "B"
     },
     {
       "id": "t1-m4",
@@ -175,8 +172,7 @@
         "p03",
         "p06"
       ],
-      "winner": "B",
-      "score": "21-16, 21-13"
+      "winner": "A"
     },
     {
       "id": "t1-m5",
@@ -189,8 +185,7 @@
         "p11",
         "p05"
       ],
-      "winner": "B",
-      "score": "21-18, 21-15"
+      "winner": "B"
     },
     {
       "id": "t1-m6",
@@ -203,8 +198,7 @@
         "p13",
         "p14"
       ],
-      "winner": "B",
-      "score": "21-13, 19-21, 21-13"
+      "winner": "B"
     },
     {
       "id": "t1-m7",
@@ -217,8 +211,7 @@
         "p12",
         "p09"
       ],
-      "winner": "B",
-      "score": "21-18, 21-19"
+      "winner": "A"
     },
     {
       "id": "t1-m8",
@@ -231,8 +224,7 @@
         "p04",
         "p07"
       ],
-      "winner": "B",
-      "score": "21-16, 21-16"
+      "winner": "B"
     },
     {
       "id": "t1-m9",
@@ -245,8 +237,7 @@
         "p03",
         "p06"
       ],
-      "winner": "B",
-      "score": "21-19, 21-15"
+      "winner": "B"
     },
     {
       "id": "t1-m10",
@@ -259,8 +250,7 @@
         "p11",
         "p05"
       ],
-      "winner": "B",
-      "score": "21-12, 21-16"
+      "winner": "A"
     },
     {
       "id": "t1-m11",
@@ -273,8 +263,7 @@
         "p13",
         "p14"
       ],
-      "winner": "B",
-      "score": "21-18, 21-12"
+      "winner": "A"
     },
     {
       "id": "t1-m12",
@@ -287,8 +276,7 @@
         "p04",
         "p07"
       ],
-      "winner": "A",
-      "score": "21-14, 18-21, 21-12"
+      "winner": "B"
     },
     {
       "id": "t1-m13",
@@ -301,8 +289,7 @@
         "p03",
         "p06"
       ],
-      "winner": "A",
-      "score": "21-16, 21-15"
+      "winner": "A"
     },
     {
       "id": "t1-m14",
@@ -315,8 +302,7 @@
         "p11",
         "p05"
       ],
-      "winner": "A",
-      "score": "21-13, 19-21, 21-13"
+      "winner": "B"
     },
     {
       "id": "t1-m15",
@@ -329,8 +315,7 @@
         "p13",
         "p14"
       ],
-      "winner": "A",
-      "score": "21-13, 21-16"
+      "winner": "B"
     },
     {
       "id": "t1-m16",
@@ -343,8 +328,7 @@
         "p03",
         "p06"
       ],
-      "winner": "A",
-      "score": "21-18, 21-16"
+      "winner": "A"
     },
     {
       "id": "t1-m17",
@@ -357,8 +341,7 @@
         "p11",
         "p05"
       ],
-      "winner": "B",
-      "score": "21-15, 19-21, 21-16"
+      "winner": "B"
     },
     {
       "id": "t1-m18",
@@ -371,8 +354,7 @@
         "p13",
         "p14"
       ],
-      "winner": "A",
-      "score": "21-13, 21-17"
+      "winner": "A"
     },
     {
       "id": "t1-m19",
@@ -385,8 +367,7 @@
         "p11",
         "p05"
       ],
-      "winner": "B",
-      "score": "21-15, 21-19"
+      "winner": "B"
     },
     {
       "id": "t1-m20",
@@ -399,8 +380,7 @@
         "p13",
         "p14"
       ],
-      "winner": "B",
-      "score": "21-15, 21-16"
+      "winner": "B"
     },
     {
       "id": "t1-m21",
@@ -413,8 +393,7 @@
         "p13",
         "p14"
       ],
-      "winner": "A",
-      "score": "21-19, 21-13"
+      "winner": "B"
     },
     {
       "id": "t2-m1",
@@ -424,11 +403,10 @@
         "p04"
       ],
       "sideB": [
-        "p07",
-        "p08"
+        "p14",
+        "p11"
       ],
-      "winner": "A",
-      "score": "21-15, 21-12"
+      "winner": "B"
     },
     {
       "id": "t2-m2",
@@ -438,11 +416,10 @@
         "p04"
       ],
       "sideB": [
-        "p05",
+        "p07",
         "p10"
       ],
-      "winner": "A",
-      "score": "21-12, 21-17"
+      "winner": "B"
     },
     {
       "id": "t2-m3",
@@ -452,11 +429,10 @@
         "p04"
       ],
       "sideB": [
-        "p14",
-        "p06"
+        "p13",
+        "p08"
       ],
-      "winner": "A",
-      "score": "21-19, 21-12"
+      "winner": "B"
     },
     {
       "id": "t2-m4",
@@ -466,11 +442,10 @@
         "p04"
       ],
       "sideB": [
-        "p11",
-        "p13"
+        "p06",
+        "p05"
       ],
-      "winner": "A",
-      "score": "21-16, 21-13"
+      "winner": "B"
     },
     {
       "id": "t2-m5",
@@ -483,8 +458,7 @@
         "p12",
         "p09"
       ],
-      "winner": "A",
-      "score": "21-12, 21-12"
+      "winner": "A"
     },
     {
       "id": "t2-m6",
@@ -497,204 +471,189 @@
         "p15",
         "p16"
       ],
-      "winner": "B",
-      "score": "21-18, 21-15"
+      "winner": "A"
     },
     {
       "id": "t2-m7",
       "trainingId": "t2",
       "sideA": [
-        "p07",
-        "p08"
+        "p14",
+        "p11"
       ],
       "sideB": [
-        "p05",
+        "p07",
         "p10"
       ],
-      "winner": "A",
-      "score": "21-14, 18-21, 21-13"
+      "winner": "B"
     },
     {
       "id": "t2-m8",
       "trainingId": "t2",
       "sideA": [
-        "p07",
-        "p08"
+        "p14",
+        "p11"
       ],
       "sideB": [
-        "p14",
-        "p06"
+        "p13",
+        "p08"
       ],
-      "winner": "B",
-      "score": "21-19, 18-21, 21-12"
+      "winner": "B"
     },
     {
       "id": "t2-m9",
       "trainingId": "t2",
       "sideA": [
-        "p07",
-        "p08"
+        "p14",
+        "p11"
       ],
       "sideB": [
-        "p11",
-        "p13"
+        "p06",
+        "p05"
       ],
-      "winner": "B",
-      "score": "21-15, 21-19"
+      "winner": "B"
     },
     {
       "id": "t2-m10",
       "trainingId": "t2",
       "sideA": [
-        "p07",
-        "p08"
+        "p14",
+        "p11"
       ],
       "sideB": [
         "p12",
         "p09"
       ],
-      "winner": "B",
-      "score": "21-14, 21-18"
+      "winner": "B"
     },
     {
       "id": "t2-m11",
       "trainingId": "t2",
       "sideA": [
+        "p14",
+        "p11"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t2-m12",
+      "trainingId": "t2",
+      "sideA": [
         "p07",
+        "p10"
+      ],
+      "sideB": [
+        "p13",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t2-m13",
+      "trainingId": "t2",
+      "sideA": [
+        "p07",
+        "p10"
+      ],
+      "sideB": [
+        "p06",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t2-m14",
+      "trainingId": "t2",
+      "sideA": [
+        "p07",
+        "p10"
+      ],
+      "sideB": [
+        "p12",
+        "p09"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t2-m15",
+      "trainingId": "t2",
+      "sideA": [
+        "p07",
+        "p10"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t2-m16",
+      "trainingId": "t2",
+      "sideA": [
+        "p13",
+        "p08"
+      ],
+      "sideB": [
+        "p06",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t2-m17",
+      "trainingId": "t2",
+      "sideA": [
+        "p13",
+        "p08"
+      ],
+      "sideB": [
+        "p12",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t2-m18",
+      "trainingId": "t2",
+      "sideA": [
+        "p13",
         "p08"
       ],
       "sideB": [
         "p15",
         "p16"
       ],
-      "winner": "B",
-      "score": "21-16, 21-19"
-    },
-    {
-      "id": "t2-m12",
-      "trainingId": "t2",
-      "sideA": [
-        "p05",
-        "p10"
-      ],
-      "sideB": [
-        "p14",
-        "p06"
-      ],
-      "winner": "B",
-      "score": "21-19, 21-14"
-    },
-    {
-      "id": "t2-m13",
-      "trainingId": "t2",
-      "sideA": [
-        "p05",
-        "p10"
-      ],
-      "sideB": [
-        "p11",
-        "p13"
-      ],
-      "winner": "B",
-      "score": "21-12, 18-21, 21-19"
-    },
-    {
-      "id": "t2-m14",
-      "trainingId": "t2",
-      "sideA": [
-        "p05",
-        "p10"
-      ],
-      "sideB": [
-        "p12",
-        "p09"
-      ],
-      "winner": "B",
-      "score": "21-16, 21-17"
-    },
-    {
-      "id": "t2-m15",
-      "trainingId": "t2",
-      "sideA": [
-        "p05",
-        "p10"
-      ],
-      "sideB": [
-        "p15",
-        "p16"
-      ],
-      "winner": "A",
-      "score": "21-16, 21-14"
-    },
-    {
-      "id": "t2-m16",
-      "trainingId": "t2",
-      "sideA": [
-        "p14",
-        "p06"
-      ],
-      "sideB": [
-        "p11",
-        "p13"
-      ],
-      "winner": "A",
-      "score": "21-16, 21-19"
-    },
-    {
-      "id": "t2-m17",
-      "trainingId": "t2",
-      "sideA": [
-        "p14",
-        "p06"
-      ],
-      "sideB": [
-        "p12",
-        "p09"
-      ],
-      "winner": "B",
-      "score": "21-13, 21-13"
-    },
-    {
-      "id": "t2-m18",
-      "trainingId": "t2",
-      "sideA": [
-        "p14",
-        "p06"
-      ],
-      "sideB": [
-        "p15",
-        "p16"
-      ],
-      "winner": "A",
-      "score": "21-14, 18-21, 21-18"
+      "winner": "A"
     },
     {
       "id": "t2-m19",
       "trainingId": "t2",
       "sideA": [
-        "p11",
-        "p13"
+        "p06",
+        "p05"
       ],
       "sideB": [
         "p12",
         "p09"
       ],
-      "winner": "B",
-      "score": "21-18, 21-12"
+      "winner": "A"
     },
     {
       "id": "t2-m20",
       "trainingId": "t2",
       "sideA": [
-        "p11",
-        "p13"
+        "p06",
+        "p05"
       ],
       "sideB": [
         "p15",
         "p16"
       ],
-      "winner": "B",
-      "score": "21-17, 21-17"
+      "winner": "A"
     },
     {
       "id": "t2-m21",
@@ -707,8 +666,7 @@
         "p15",
         "p16"
       ],
-      "winner": "B",
-      "score": "21-13, 21-18"
+      "winner": "A"
     },
     {
       "id": "t3-m1",
@@ -718,11 +676,10 @@
         "p02"
       ],
       "sideB": [
-        "p14",
-        "p08"
+        "p12",
+        "p11"
       ],
-      "winner": "A",
-      "score": "21-17, 20-21, 21-16"
+      "winner": "A"
     },
     {
       "id": "t3-m2",
@@ -732,11 +689,10 @@
         "p02"
       ],
       "sideB": [
-        "p05",
-        "p10"
+        "p08",
+        "p14"
       ],
-      "winner": "A",
-      "score": "21-19, 21-12"
+      "winner": "A"
     },
     {
       "id": "t3-m3",
@@ -746,11 +702,10 @@
         "p02"
       ],
       "sideB": [
-        "p09",
+        "p06",
         "p13"
       ],
-      "winner": "A",
-      "score": "21-14, 18-21, 21-17"
+      "winner": "A"
     },
     {
       "id": "t3-m4",
@@ -760,11 +715,10 @@
         "p02"
       ],
       "sideB": [
-        "p06",
-        "p11"
+        "p09",
+        "p10"
       ],
-      "winner": "B",
-      "score": "21-15, 21-12"
+      "winner": "A"
     },
     {
       "id": "t3-m5",
@@ -774,11 +728,10 @@
         "p02"
       ],
       "sideB": [
-        "p12",
-        "p07"
+        "p07",
+        "p05"
       ],
-      "winner": "B",
-      "score": "21-12, 21-19"
+      "winner": "A"
     },
     {
       "id": "t3-m6",
@@ -791,218 +744,202 @@
         "p15",
         "p16"
       ],
-      "winner": "A",
-      "score": "21-15, 21-19"
+      "winner": "A"
     },
     {
       "id": "t3-m7",
       "trainingId": "t3",
       "sideA": [
-        "p14",
-        "p08"
+        "p12",
+        "p11"
       ],
       "sideB": [
-        "p05",
-        "p10"
+        "p08",
+        "p14"
       ],
-      "winner": "A",
-      "score": "21-18, 21-19"
+      "winner": "B"
     },
     {
       "id": "t3-m8",
       "trainingId": "t3",
       "sideA": [
-        "p14",
-        "p08"
+        "p12",
+        "p11"
       ],
       "sideB": [
-        "p09",
+        "p06",
         "p13"
       ],
-      "winner": "A",
-      "score": "21-15, 21-19"
+      "winner": "B"
     },
     {
       "id": "t3-m9",
       "trainingId": "t3",
       "sideA": [
-        "p14",
-        "p08"
-      ],
-      "sideB": [
-        "p06",
+        "p12",
         "p11"
       ],
-      "winner": "A",
-      "score": "21-19, 21-14"
+      "sideB": [
+        "p09",
+        "p10"
+      ],
+      "winner": "B"
     },
     {
       "id": "t3-m10",
       "trainingId": "t3",
       "sideA": [
-        "p14",
-        "p08"
+        "p12",
+        "p11"
       ],
       "sideB": [
-        "p12",
-        "p07"
+        "p07",
+        "p05"
       ],
-      "winner": "B",
-      "score": "21-17, 21-13"
+      "winner": "B"
     },
     {
       "id": "t3-m11",
       "trainingId": "t3",
       "sideA": [
-        "p14",
-        "p08"
+        "p12",
+        "p11"
       ],
       "sideB": [
         "p15",
         "p16"
       ],
-      "winner": "A",
-      "score": "21-17, 21-17"
+      "winner": "A"
     },
     {
       "id": "t3-m12",
       "trainingId": "t3",
       "sideA": [
-        "p05",
-        "p10"
+        "p08",
+        "p14"
       ],
       "sideB": [
-        "p09",
+        "p06",
         "p13"
       ],
-      "winner": "A",
-      "score": "21-14, 20-21, 21-18"
+      "winner": "A"
     },
     {
       "id": "t3-m13",
       "trainingId": "t3",
       "sideA": [
-        "p05",
-        "p10"
+        "p08",
+        "p14"
       ],
       "sideB": [
-        "p06",
-        "p11"
+        "p09",
+        "p10"
       ],
-      "winner": "A",
-      "score": "21-16, 18-21, 21-16"
+      "winner": "B"
     },
     {
       "id": "t3-m14",
       "trainingId": "t3",
       "sideA": [
-        "p05",
-        "p10"
+        "p08",
+        "p14"
       ],
       "sideB": [
-        "p12",
-        "p07"
+        "p07",
+        "p05"
       ],
-      "winner": "B",
-      "score": "21-18, 18-21, 21-13"
+      "winner": "B"
     },
     {
       "id": "t3-m15",
       "trainingId": "t3",
       "sideA": [
-        "p05",
+        "p08",
+        "p14"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t3-m16",
+      "trainingId": "t3",
+      "sideA": [
+        "p06",
+        "p13"
+      ],
+      "sideB": [
+        "p09",
+        "p10"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t3-m17",
+      "trainingId": "t3",
+      "sideA": [
+        "p06",
+        "p13"
+      ],
+      "sideB": [
+        "p07",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t3-m18",
+      "trainingId": "t3",
+      "sideA": [
+        "p06",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t3-m19",
+      "trainingId": "t3",
+      "sideA": [
+        "p09",
+        "p10"
+      ],
+      "sideB": [
+        "p07",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t3-m20",
+      "trainingId": "t3",
+      "sideA": [
+        "p09",
         "p10"
       ],
       "sideB": [
         "p15",
         "p16"
       ],
-      "winner": "A",
-      "score": "21-16, 21-15"
-    },
-    {
-      "id": "t3-m16",
-      "trainingId": "t3",
-      "sideA": [
-        "p09",
-        "p13"
-      ],
-      "sideB": [
-        "p06",
-        "p11"
-      ],
-      "winner": "B",
-      "score": "21-13, 19-21, 21-18"
-    },
-    {
-      "id": "t3-m17",
-      "trainingId": "t3",
-      "sideA": [
-        "p09",
-        "p13"
-      ],
-      "sideB": [
-        "p12",
-        "p07"
-      ],
-      "winner": "B",
-      "score": "21-17, 21-15"
-    },
-    {
-      "id": "t3-m18",
-      "trainingId": "t3",
-      "sideA": [
-        "p09",
-        "p13"
-      ],
-      "sideB": [
-        "p15",
-        "p16"
-      ],
-      "winner": "A",
-      "score": "21-18, 21-14"
-    },
-    {
-      "id": "t3-m19",
-      "trainingId": "t3",
-      "sideA": [
-        "p06",
-        "p11"
-      ],
-      "sideB": [
-        "p12",
-        "p07"
-      ],
-      "winner": "B",
-      "score": "21-14, 21-16"
-    },
-    {
-      "id": "t3-m20",
-      "trainingId": "t3",
-      "sideA": [
-        "p06",
-        "p11"
-      ],
-      "sideB": [
-        "p15",
-        "p16"
-      ],
-      "winner": "A",
-      "score": "21-18, 18-21, 21-18"
+      "winner": "A"
     },
     {
       "id": "t3-m21",
       "trainingId": "t3",
       "sideA": [
-        "p12",
-        "p07"
+        "p07",
+        "p05"
       ],
       "sideB": [
         "p15",
         "p16"
       ],
-      "winner": "A",
-      "score": "21-14, 21-12"
+      "winner": "A"
     },
     {
       "id": "t4-m1",
@@ -1013,10 +950,9 @@
       ],
       "sideB": [
         "p05",
-        "p04"
+        "p08"
       ],
-      "winner": "A",
-      "score": "21-12, 21-17"
+      "winner": "A"
     },
     {
       "id": "t4-m2",
@@ -1026,11 +962,10 @@
         "p03"
       ],
       "sideB": [
-        "p07",
-        "p08"
+        "p11",
+        "p06"
       ],
-      "winner": "A",
-      "score": "21-18, 18-21, 21-14"
+      "winner": "B"
     },
     {
       "id": "t4-m3",
@@ -1040,11 +975,10 @@
         "p03"
       ],
       "sideB": [
-        "p11",
+        "p04",
         "p12"
       ],
-      "winner": "A",
-      "score": "21-17, 18-21, 21-18"
+      "winner": "B"
     },
     {
       "id": "t4-m4",
@@ -1054,11 +988,10 @@
         "p03"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p07",
+        "p09"
       ],
-      "winner": "A",
-      "score": "21-12, 21-16"
+      "winner": "B"
     },
     {
       "id": "t4-m5",
@@ -1068,11 +1001,10 @@
         "p03"
       ],
       "sideB": [
-        "p09",
-        "p06"
+        "p10",
+        "p13"
       ],
-      "winner": "A",
-      "score": "21-16, 21-19"
+      "winner": "A"
     },
     {
       "id": "t4-m6",
@@ -1085,195 +1017,194 @@
         "p14",
         "p15"
       ],
-      "winner": "A",
-      "score": "21-17, 20-21, 21-18"
+      "winner": "B"
     },
     {
       "id": "t4-m7",
       "trainingId": "t4",
       "sideA": [
         "p05",
-        "p04"
-      ],
-      "sideB": [
-        "p07",
         "p08"
       ],
-      "winner": "A",
-      "score": "21-19, 21-12"
+      "sideB": [
+        "p11",
+        "p06"
+      ],
+      "winner": "A"
     },
     {
       "id": "t4-m8",
       "trainingId": "t4",
       "sideA": [
         "p05",
-        "p04"
+        "p08"
       ],
       "sideB": [
-        "p11",
+        "p04",
         "p12"
       ],
-      "winner": "A",
-      "score": "21-16, 18-21, 21-17"
+      "winner": "A"
     },
     {
       "id": "t4-m9",
       "trainingId": "t4",
       "sideA": [
         "p05",
-        "p04"
+        "p08"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p07",
+        "p09"
       ],
-      "winner": "A",
-      "score": "21-14, 21-12"
+      "winner": "B"
     },
     {
       "id": "t4-m10",
       "trainingId": "t4",
       "sideA": [
         "p05",
-        "p04"
+        "p08"
       ],
       "sideB": [
-        "p09",
-        "p06"
+        "p10",
+        "p13"
       ],
-      "winner": "A",
-      "score": "21-13, 21-19"
+      "winner": "A"
     },
     {
       "id": "t4-m11",
       "trainingId": "t4",
       "sideA": [
         "p05",
-        "p04"
+        "p08"
       ],
       "sideB": [
         "p14",
         "p15"
       ],
-      "winner": "A",
-      "score": "21-12, 20-21, 21-19"
+      "winner": "B"
     },
     {
       "id": "t4-m12",
       "trainingId": "t4",
       "sideA": [
-        "p07",
-        "p08"
+        "p11",
+        "p06"
       ],
       "sideB": [
-        "p11",
+        "p04",
         "p12"
       ],
-      "winner": "B",
-      "score": "21-14, 20-21, 21-19"
+      "winner": "A"
     },
     {
       "id": "t4-m13",
       "trainingId": "t4",
       "sideA": [
-        "p07",
-        "p08"
+        "p11",
+        "p06"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p07",
+        "p09"
       ],
-      "winner": "A",
-      "score": "21-14, 21-12"
+      "winner": "A"
     },
     {
       "id": "t4-m14",
       "trainingId": "t4",
       "sideA": [
-        "p07",
-        "p08"
-      ],
-      "sideB": [
-        "p09",
+        "p11",
         "p06"
       ],
-      "winner": "A",
-      "score": "21-19, 20-21, 21-18"
+      "sideB": [
+        "p10",
+        "p13"
+      ],
+      "winner": "A"
     },
     {
       "id": "t4-m15",
       "trainingId": "t4",
       "sideA": [
-        "p07",
-        "p08"
+        "p11",
+        "p06"
       ],
       "sideB": [
         "p14",
         "p15"
       ],
-      "winner": "B",
-      "score": "21-13, 21-18"
+      "winner": "B"
     },
     {
       "id": "t4-m16",
       "trainingId": "t4",
       "sideA": [
-        "p11",
+        "p04",
         "p12"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p07",
+        "p09"
       ],
-      "winner": "B",
-      "score": "21-18, 20-21, 21-14"
+      "winner": "A"
     },
     {
       "id": "t4-m17",
       "trainingId": "t4",
       "sideA": [
-        "p11",
+        "p04",
         "p12"
       ],
       "sideB": [
-        "p09",
-        "p06"
+        "p10",
+        "p13"
       ],
-      "winner": "B",
-      "score": "21-18, 21-13"
+      "winner": "B"
     },
     {
       "id": "t4-m18",
       "trainingId": "t4",
       "sideA": [
-        "p11",
+        "p04",
         "p12"
       ],
       "sideB": [
         "p14",
         "p15"
       ],
-      "winner": "B",
-      "score": "21-15, 18-21, 21-13"
+      "winner": "A"
     },
     {
       "id": "t4-m19",
       "trainingId": "t4",
       "sideA": [
+        "p07",
+        "p09"
+      ],
+      "sideB": [
         "p10",
         "p13"
       ],
-      "sideB": [
-        "p09",
-        "p06"
-      ],
-      "winner": "B",
-      "score": "21-16, 19-21, 21-17"
+      "winner": "A"
     },
     {
       "id": "t4-m20",
       "trainingId": "t4",
       "sideA": [
+        "p07",
+        "p09"
+      ],
+      "sideB": [
+        "p14",
+        "p15"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t4-m21",
+      "trainingId": "t4",
+      "sideA": [
         "p10",
         "p13"
       ],
@@ -1281,22 +1212,7 @@
         "p14",
         "p15"
       ],
-      "winner": "B",
-      "score": "21-13, 21-12"
-    },
-    {
-      "id": "t4-m21",
-      "trainingId": "t4",
-      "sideA": [
-        "p09",
-        "p06"
-      ],
-      "sideB": [
-        "p14",
-        "p15"
-      ],
-      "winner": "A",
-      "score": "21-17, 21-12"
+      "winner": "A"
     }
   ]
 }

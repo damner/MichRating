@@ -26,7 +26,7 @@ const WINDOWS = [0, 2, 4, 1];
 const PLAYERS_PER_TRAINING = 14;
 const ROUND_ROBIN_PAIRS = 7;
 const SEED = 20261203;
-const SEED_VERSION = "2026-12-03.2";
+const SEED_VERSION = "2026-12-04.1";
 
 function mulberry32(seed: number): () => number {
   let state = seed;
@@ -66,13 +66,6 @@ function pairRating(pair: [string, string]): number {
   return ((ratingById.get(pair[0]) ?? 0) + (ratingById.get(pair[1]) ?? 0)) / 2;
 }
 
-function makeScore(): string {
-  const loserPoints = () => 12 + Math.floor(random() * 8);
-  if (random() < 0.3) {
-    return `21-${loserPoints()}, ${18 + Math.floor(random() * 3)}-21, 21-${loserPoints()}`;
-  }
-  return `21-${loserPoints()}, 21-${loserPoints()}`;
-}
 
 const trainings: Array<{ id: string; date: string; createdAt: string }> = [];
 const matches: Array<{
@@ -81,7 +74,6 @@ const matches: Array<{
   sideA: [string, string];
   sideB: [string, string];
   winner: "A" | "B";
-  score?: string;
 }> = [];
 
 DATES.forEach((date, trainingIndex) => {
@@ -128,7 +120,6 @@ DATES.forEach((date, trainingIndex) => {
         sideA,
         sideB,
         winner,
-        score: makeScore(),
       });
     }
   }

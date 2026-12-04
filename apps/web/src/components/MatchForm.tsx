@@ -17,7 +17,6 @@ export function MatchForm({ trainingId, existing, onDone }: MatchFormProps) {
   const [sideB1, setSideB1] = useState(existing?.sideB[0] ?? "");
   const [sideB2, setSideB2] = useState(existing?.sideB[1] ?? "");
   const [winner, setWinner] = useState<Side>(existing?.winner ?? "A");
-  const [score, setScore] = useState(existing?.score ?? "");
 
   const picked = [sideA1, sideA2, sideB1, sideB2];
   const filled = picked.every(Boolean);
@@ -33,7 +32,6 @@ export function MatchForm({ trainingId, existing, onDone }: MatchFormProps) {
         sideA: [sideA1, sideA2],
         sideB: [sideB1, sideB2],
         winner,
-        score: score.trim() ? score.trim() : undefined,
       }
     : null;
 
@@ -86,35 +84,21 @@ export function MatchForm({ trainingId, existing, onDone }: MatchFormProps) {
         />
       </div>
 
-      <div className="mt-3 grid gap-3 sm:grid-cols-2">
-        <div>
-          <span className={labelClass}>Победитель</span>
-          <div className="flex rounded-lg bg-slate-100 p-0.5 text-sm font-medium">
-            {(["A", "B"] as const).map((side) => (
-              <button
-                key={side}
-                type="button"
-                onClick={() => setWinner(side)}
-                className={`flex-1 rounded-md px-3 py-1.5 transition ${
-                  winner === side ? "bg-white text-slate-900 shadow-sm" : "text-slate-500"
-                }`}
-              >
-                Пара {side}
-              </button>
-            ))}
-          </div>
-        </div>
-        <div>
-          <label className={labelClass} htmlFor="match-score">
-            Счёт (не влияет на рейтинг)
-          </label>
-          <input
-            id="match-score"
-            className={inputClass}
-            value={score}
-            onChange={(event) => setScore(event.target.value)}
-            placeholder="21-15, 21-18"
-          />
+      <div className="mt-3">
+        <span className={labelClass}>Победитель</span>
+        <div className="flex max-w-xs rounded-lg bg-slate-100 p-0.5 text-sm font-medium">
+          {(["A", "B"] as const).map((side) => (
+            <button
+              key={side}
+              type="button"
+              onClick={() => setWinner(side)}
+              className={`flex-1 rounded-md px-3 py-1.5 transition ${
+                winner === side ? "bg-white text-slate-900 shadow-sm" : "text-slate-500"
+              }`}
+            >
+              Пара {side}
+            </button>
+          ))}
         </div>
       </div>
 
