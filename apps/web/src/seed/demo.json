@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "seedVersion": "2026-12-04.1",
+  "seedVersion": "2026-12-04.2",
   "players": [
     {
       "id": "p01",
@@ -102,23 +102,68 @@
   "trainings": [
     {
       "id": "t1",
-      "date": "2026-11-11",
-      "createdAt": "2026-11-11T20:00:00+03:00"
+      "date": "2026-09-09",
+      "createdAt": "2026-09-09T20:00:00+03:00"
     },
     {
       "id": "t2",
-      "date": "2026-11-18",
-      "createdAt": "2026-11-18T20:05:00+03:00"
+      "date": "2026-09-16",
+      "createdAt": "2026-09-16T20:05:00+03:00"
     },
     {
       "id": "t3",
-      "date": "2026-11-25",
-      "createdAt": "2026-11-25T20:10:00+03:00"
+      "date": "2026-09-23",
+      "createdAt": "2026-09-23T20:10:00+03:00"
     },
     {
       "id": "t4",
+      "date": "2026-09-30",
+      "createdAt": "2026-09-30T20:15:00+03:00"
+    },
+    {
+      "id": "t5",
+      "date": "2026-10-07",
+      "createdAt": "2026-10-07T20:20:00+03:00"
+    },
+    {
+      "id": "t6",
+      "date": "2026-10-14",
+      "createdAt": "2026-10-14T20:25:00+03:00"
+    },
+    {
+      "id": "t7",
+      "date": "2026-10-21",
+      "createdAt": "2026-10-21T20:30:00+03:00"
+    },
+    {
+      "id": "t8",
+      "date": "2026-10-28",
+      "createdAt": "2026-10-28T20:35:00+03:00"
+    },
+    {
+      "id": "t9",
+      "date": "2026-11-04",
+      "createdAt": "2026-11-04T20:40:00+03:00"
+    },
+    {
+      "id": "t10",
+      "date": "2026-11-11",
+      "createdAt": "2026-11-11T20:45:00+03:00"
+    },
+    {
+      "id": "t11",
+      "date": "2026-11-18",
+      "createdAt": "2026-11-18T20:50:00+03:00"
+    },
+    {
+      "id": "t12",
+      "date": "2026-11-25",
+      "createdAt": "2026-11-25T20:55:00+03:00"
+    },
+    {
+      "id": "t13",
       "date": "2026-12-02",
-      "createdAt": "2026-12-02T20:15:00+03:00"
+      "createdAt": "2026-12-02T20:60:00+03:00"
     }
   ],
   "matches": [
@@ -399,7 +444,7 @@
       "id": "t2-m1",
       "trainingId": "t2",
       "sideA": [
-        "p03",
+        "p01",
         "p04"
       ],
       "sideB": [
@@ -412,7 +457,7 @@
       "id": "t2-m2",
       "trainingId": "t2",
       "sideA": [
-        "p03",
+        "p01",
         "p04"
       ],
       "sideB": [
@@ -425,7 +470,7 @@
       "id": "t2-m3",
       "trainingId": "t2",
       "sideA": [
-        "p03",
+        "p01",
         "p04"
       ],
       "sideB": [
@@ -438,20 +483,20 @@
       "id": "t2-m4",
       "trainingId": "t2",
       "sideA": [
-        "p03",
+        "p01",
         "p04"
       ],
       "sideB": [
         "p06",
         "p05"
       ],
-      "winner": "B"
+      "winner": "A"
     },
     {
       "id": "t2-m5",
       "trainingId": "t2",
       "sideA": [
-        "p03",
+        "p01",
         "p04"
       ],
       "sideB": [
@@ -464,7 +509,7 @@
       "id": "t2-m6",
       "trainingId": "t2",
       "sideA": [
-        "p03",
+        "p01",
         "p04"
       ],
       "sideB": [
@@ -702,10 +747,10 @@
         "p02"
       ],
       "sideB": [
-        "p06",
+        "p04",
         "p13"
       ],
-      "winner": "A"
+      "winner": "B"
     },
     {
       "id": "t3-m4",
@@ -729,7 +774,7 @@
       ],
       "sideB": [
         "p07",
-        "p05"
+        "p03"
       ],
       "winner": "A"
     },
@@ -767,7 +812,7 @@
         "p11"
       ],
       "sideB": [
-        "p06",
+        "p04",
         "p13"
       ],
       "winner": "B"
@@ -794,7 +839,7 @@
       ],
       "sideB": [
         "p07",
-        "p05"
+        "p03"
       ],
       "winner": "B"
     },
@@ -819,10 +864,10 @@
         "p14"
       ],
       "sideB": [
-        "p06",
+        "p04",
         "p13"
       ],
-      "winner": "A"
+      "winner": "B"
     },
     {
       "id": "t3-m13",
@@ -846,7 +891,7 @@
       ],
       "sideB": [
         "p07",
-        "p05"
+        "p03"
       ],
       "winner": "B"
     },
@@ -867,7 +912,7 @@
       "id": "t3-m16",
       "trainingId": "t3",
       "sideA": [
-        "p06",
+        "p04",
         "p13"
       ],
       "sideB": [
@@ -880,12 +925,12 @@
       "id": "t3-m17",
       "trainingId": "t3",
       "sideA": [
-        "p06",
+        "p04",
         "p13"
       ],
       "sideB": [
         "p07",
-        "p05"
+        "p03"
       ],
       "winner": "A"
     },
@@ -893,7 +938,7 @@
       "id": "t3-m18",
       "trainingId": "t3",
       "sideA": [
-        "p06",
+        "p04",
         "p13"
       ],
       "sideB": [
@@ -911,7 +956,7 @@
       ],
       "sideB": [
         "p07",
-        "p05"
+        "p03"
       ],
       "winner": "B"
     },
@@ -933,7 +978,7 @@
       "trainingId": "t3",
       "sideA": [
         "p07",
-        "p05"
+        "p03"
       ],
       "sideB": [
         "p15",
@@ -945,12 +990,12 @@
       "id": "t4-m1",
       "trainingId": "t4",
       "sideA": [
-        "p02",
-        "p03"
+        "p01",
+        "p02"
       ],
       "sideB": [
-        "p05",
-        "p08"
+        "p04",
+        "p07"
       ],
       "winner": "A"
     },
@@ -958,12 +1003,12 @@
       "id": "t4-m2",
       "trainingId": "t4",
       "sideA": [
-        "p02",
-        "p03"
+        "p01",
+        "p02"
       ],
       "sideB": [
-        "p11",
-        "p06"
+        "p12",
+        "p05"
       ],
       "winner": "B"
     },
@@ -971,12 +1016,12 @@
       "id": "t4-m3",
       "trainingId": "t4",
       "sideA": [
-        "p02",
-        "p03"
+        "p01",
+        "p02"
       ],
       "sideB": [
-        "p04",
-        "p12"
+        "p03",
+        "p13"
       ],
       "winner": "B"
     },
@@ -984,12 +1029,12 @@
       "id": "t4-m4",
       "trainingId": "t4",
       "sideA": [
-        "p02",
-        "p03"
+        "p01",
+        "p02"
       ],
       "sideB": [
-        "p07",
-        "p09"
+        "p06",
+        "p10"
       ],
       "winner": "B"
     },
@@ -997,12 +1042,12 @@
       "id": "t4-m5",
       "trainingId": "t4",
       "sideA": [
-        "p02",
-        "p03"
+        "p01",
+        "p02"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p11",
+        "p14"
       ],
       "winner": "A"
     },
@@ -1010,12 +1055,12 @@
       "id": "t4-m6",
       "trainingId": "t4",
       "sideA": [
-        "p02",
-        "p03"
+        "p01",
+        "p02"
       ],
       "sideB": [
-        "p14",
-        "p15"
+        "p15",
+        "p16"
       ],
       "winner": "B"
     },
@@ -1023,12 +1068,12 @@
       "id": "t4-m7",
       "trainingId": "t4",
       "sideA": [
-        "p05",
-        "p08"
+        "p04",
+        "p07"
       ],
       "sideB": [
-        "p11",
-        "p06"
+        "p12",
+        "p05"
       ],
       "winner": "A"
     },
@@ -1036,12 +1081,12 @@
       "id": "t4-m8",
       "trainingId": "t4",
       "sideA": [
-        "p05",
-        "p08"
+        "p04",
+        "p07"
       ],
       "sideB": [
-        "p04",
-        "p12"
+        "p03",
+        "p13"
       ],
       "winner": "A"
     },
@@ -1049,12 +1094,12 @@
       "id": "t4-m9",
       "trainingId": "t4",
       "sideA": [
-        "p05",
-        "p08"
+        "p04",
+        "p07"
       ],
       "sideB": [
-        "p07",
-        "p09"
+        "p06",
+        "p10"
       ],
       "winner": "B"
     },
@@ -1062,12 +1107,12 @@
       "id": "t4-m10",
       "trainingId": "t4",
       "sideA": [
-        "p05",
-        "p08"
+        "p04",
+        "p07"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p11",
+        "p14"
       ],
       "winner": "A"
     },
@@ -1075,12 +1120,12 @@
       "id": "t4-m11",
       "trainingId": "t4",
       "sideA": [
-        "p05",
-        "p08"
+        "p04",
+        "p07"
       ],
       "sideB": [
-        "p14",
-        "p15"
+        "p15",
+        "p16"
       ],
       "winner": "B"
     },
@@ -1088,12 +1133,12 @@
       "id": "t4-m12",
       "trainingId": "t4",
       "sideA": [
-        "p11",
-        "p06"
+        "p12",
+        "p05"
       ],
       "sideB": [
-        "p04",
-        "p12"
+        "p03",
+        "p13"
       ],
       "winner": "A"
     },
@@ -1101,12 +1146,12 @@
       "id": "t4-m13",
       "trainingId": "t4",
       "sideA": [
-        "p11",
-        "p06"
+        "p12",
+        "p05"
       ],
       "sideB": [
-        "p07",
-        "p09"
+        "p06",
+        "p10"
       ],
       "winner": "A"
     },
@@ -1114,12 +1159,12 @@
       "id": "t4-m14",
       "trainingId": "t4",
       "sideA": [
-        "p11",
-        "p06"
+        "p12",
+        "p05"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p11",
+        "p14"
       ],
       "winner": "A"
     },
@@ -1127,12 +1172,12 @@
       "id": "t4-m15",
       "trainingId": "t4",
       "sideA": [
-        "p11",
-        "p06"
+        "p12",
+        "p05"
       ],
       "sideB": [
-        "p14",
-        "p15"
+        "p15",
+        "p16"
       ],
       "winner": "B"
     },
@@ -1140,12 +1185,12 @@
       "id": "t4-m16",
       "trainingId": "t4",
       "sideA": [
-        "p04",
-        "p12"
+        "p03",
+        "p13"
       ],
       "sideB": [
-        "p07",
-        "p09"
+        "p06",
+        "p10"
       ],
       "winner": "A"
     },
@@ -1153,12 +1198,12 @@
       "id": "t4-m17",
       "trainingId": "t4",
       "sideA": [
-        "p04",
-        "p12"
+        "p03",
+        "p13"
       ],
       "sideB": [
-        "p10",
-        "p13"
+        "p11",
+        "p14"
       ],
       "winner": "B"
     },
@@ -1166,7 +1211,2230 @@
       "id": "t4-m18",
       "trainingId": "t4",
       "sideA": [
+        "p03",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t4-m19",
+      "trainingId": "t4",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p11",
+        "p14"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t4-m20",
+      "trainingId": "t4",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t4-m21",
+      "trainingId": "t4",
+      "sideA": [
+        "p11",
+        "p14"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m1",
+      "trainingId": "t5",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p05",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m2",
+      "trainingId": "t5",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p10",
+        "p14"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m3",
+      "trainingId": "t5",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p08",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m4",
+      "trainingId": "t5",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
         "p04",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m5",
+      "trainingId": "t5",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p06",
+        "p03"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m6",
+      "trainingId": "t5",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m7",
+      "trainingId": "t5",
+      "sideA": [
+        "p05",
+        "p09"
+      ],
+      "sideB": [
+        "p10",
+        "p14"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m8",
+      "trainingId": "t5",
+      "sideA": [
+        "p05",
+        "p09"
+      ],
+      "sideB": [
+        "p08",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m9",
+      "trainingId": "t5",
+      "sideA": [
+        "p05",
+        "p09"
+      ],
+      "sideB": [
+        "p04",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m10",
+      "trainingId": "t5",
+      "sideA": [
+        "p05",
+        "p09"
+      ],
+      "sideB": [
+        "p06",
+        "p03"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m11",
+      "trainingId": "t5",
+      "sideA": [
+        "p05",
+        "p09"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m12",
+      "trainingId": "t5",
+      "sideA": [
+        "p10",
+        "p14"
+      ],
+      "sideB": [
+        "p08",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m13",
+      "trainingId": "t5",
+      "sideA": [
+        "p10",
+        "p14"
+      ],
+      "sideB": [
+        "p04",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m14",
+      "trainingId": "t5",
+      "sideA": [
+        "p10",
+        "p14"
+      ],
+      "sideB": [
+        "p06",
+        "p03"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m15",
+      "trainingId": "t5",
+      "sideA": [
+        "p10",
+        "p14"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m16",
+      "trainingId": "t5",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p04",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m17",
+      "trainingId": "t5",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p06",
+        "p03"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m18",
+      "trainingId": "t5",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m19",
+      "trainingId": "t5",
+      "sideA": [
+        "p04",
+        "p07"
+      ],
+      "sideB": [
+        "p06",
+        "p03"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t5-m20",
+      "trainingId": "t5",
+      "sideA": [
+        "p04",
+        "p07"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t5-m21",
+      "trainingId": "t5",
+      "sideA": [
+        "p06",
+        "p03"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m1",
+      "trainingId": "t6",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p05",
+        "p04"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m2",
+      "trainingId": "t6",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p03",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m3",
+      "trainingId": "t6",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p06",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m4",
+      "trainingId": "t6",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m5",
+      "trainingId": "t6",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p10",
+        "p11"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m6",
+      "trainingId": "t6",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p13",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m7",
+      "trainingId": "t6",
+      "sideA": [
+        "p05",
+        "p04"
+      ],
+      "sideB": [
+        "p03",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m8",
+      "trainingId": "t6",
+      "sideA": [
+        "p05",
+        "p04"
+      ],
+      "sideB": [
+        "p06",
+        "p08"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m9",
+      "trainingId": "t6",
+      "sideA": [
+        "p05",
+        "p04"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m10",
+      "trainingId": "t6",
+      "sideA": [
+        "p05",
+        "p04"
+      ],
+      "sideB": [
+        "p10",
+        "p11"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m11",
+      "trainingId": "t6",
+      "sideA": [
+        "p05",
+        "p04"
+      ],
+      "sideB": [
+        "p13",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m12",
+      "trainingId": "t6",
+      "sideA": [
+        "p03",
+        "p12"
+      ],
+      "sideB": [
+        "p06",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m13",
+      "trainingId": "t6",
+      "sideA": [
+        "p03",
+        "p12"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m14",
+      "trainingId": "t6",
+      "sideA": [
+        "p03",
+        "p12"
+      ],
+      "sideB": [
+        "p10",
+        "p11"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m15",
+      "trainingId": "t6",
+      "sideA": [
+        "p03",
+        "p12"
+      ],
+      "sideB": [
+        "p13",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m16",
+      "trainingId": "t6",
+      "sideA": [
+        "p06",
+        "p08"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m17",
+      "trainingId": "t6",
+      "sideA": [
+        "p06",
+        "p08"
+      ],
+      "sideB": [
+        "p10",
+        "p11"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m18",
+      "trainingId": "t6",
+      "sideA": [
+        "p06",
+        "p08"
+      ],
+      "sideB": [
+        "p13",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t6-m19",
+      "trainingId": "t6",
+      "sideA": [
+        "p09",
+        "p07"
+      ],
+      "sideB": [
+        "p10",
+        "p11"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m20",
+      "trainingId": "t6",
+      "sideA": [
+        "p09",
+        "p07"
+      ],
+      "sideB": [
+        "p13",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t6-m21",
+      "trainingId": "t6",
+      "sideA": [
+        "p10",
+        "p11"
+      ],
+      "sideB": [
+        "p13",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m1",
+      "trainingId": "t7",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p12",
+        "p14"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m2",
+      "trainingId": "t7",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p05",
+        "p11"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m3",
+      "trainingId": "t7",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p09",
+        "p13"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m4",
+      "trainingId": "t7",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p10",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m5",
+      "trainingId": "t7",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p08",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m6",
+      "trainingId": "t7",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m7",
+      "trainingId": "t7",
+      "sideA": [
+        "p12",
+        "p14"
+      ],
+      "sideB": [
+        "p05",
+        "p11"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m8",
+      "trainingId": "t7",
+      "sideA": [
+        "p12",
+        "p14"
+      ],
+      "sideB": [
+        "p09",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m9",
+      "trainingId": "t7",
+      "sideA": [
+        "p12",
+        "p14"
+      ],
+      "sideB": [
+        "p10",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m10",
+      "trainingId": "t7",
+      "sideA": [
+        "p12",
+        "p14"
+      ],
+      "sideB": [
+        "p08",
+        "p06"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m11",
+      "trainingId": "t7",
+      "sideA": [
+        "p12",
+        "p14"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m12",
+      "trainingId": "t7",
+      "sideA": [
+        "p05",
+        "p11"
+      ],
+      "sideB": [
+        "p09",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m13",
+      "trainingId": "t7",
+      "sideA": [
+        "p05",
+        "p11"
+      ],
+      "sideB": [
+        "p10",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m14",
+      "trainingId": "t7",
+      "sideA": [
+        "p05",
+        "p11"
+      ],
+      "sideB": [
+        "p08",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m15",
+      "trainingId": "t7",
+      "sideA": [
+        "p05",
+        "p11"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m16",
+      "trainingId": "t7",
+      "sideA": [
+        "p09",
+        "p13"
+      ],
+      "sideB": [
+        "p10",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m17",
+      "trainingId": "t7",
+      "sideA": [
+        "p09",
+        "p13"
+      ],
+      "sideB": [
+        "p08",
+        "p06"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m18",
+      "trainingId": "t7",
+      "sideA": [
+        "p09",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t7-m19",
+      "trainingId": "t7",
+      "sideA": [
+        "p10",
+        "p07"
+      ],
+      "sideB": [
+        "p08",
+        "p06"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m20",
+      "trainingId": "t7",
+      "sideA": [
+        "p10",
+        "p07"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t7-m21",
+      "trainingId": "t7",
+      "sideA": [
+        "p08",
+        "p06"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m1",
+      "trainingId": "t8",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p10",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m2",
+      "trainingId": "t8",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p09",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m3",
+      "trainingId": "t8",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p11",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m4",
+      "trainingId": "t8",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p03",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m5",
+      "trainingId": "t8",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p14",
+        "p08"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m6",
+      "trainingId": "t8",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m7",
+      "trainingId": "t8",
+      "sideA": [
+        "p10",
+        "p13"
+      ],
+      "sideB": [
+        "p09",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m8",
+      "trainingId": "t8",
+      "sideA": [
+        "p10",
+        "p13"
+      ],
+      "sideB": [
+        "p11",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m9",
+      "trainingId": "t8",
+      "sideA": [
+        "p10",
+        "p13"
+      ],
+      "sideB": [
+        "p03",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m10",
+      "trainingId": "t8",
+      "sideA": [
+        "p10",
+        "p13"
+      ],
+      "sideB": [
+        "p14",
+        "p08"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m11",
+      "trainingId": "t8",
+      "sideA": [
+        "p10",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m12",
+      "trainingId": "t8",
+      "sideA": [
+        "p09",
+        "p06"
+      ],
+      "sideB": [
+        "p11",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m13",
+      "trainingId": "t8",
+      "sideA": [
+        "p09",
+        "p06"
+      ],
+      "sideB": [
+        "p03",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m14",
+      "trainingId": "t8",
+      "sideA": [
+        "p09",
+        "p06"
+      ],
+      "sideB": [
+        "p14",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m15",
+      "trainingId": "t8",
+      "sideA": [
+        "p09",
+        "p06"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m16",
+      "trainingId": "t8",
+      "sideA": [
+        "p11",
+        "p07"
+      ],
+      "sideB": [
+        "p03",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m17",
+      "trainingId": "t8",
+      "sideA": [
+        "p11",
+        "p07"
+      ],
+      "sideB": [
+        "p14",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m18",
+      "trainingId": "t8",
+      "sideA": [
+        "p11",
+        "p07"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m19",
+      "trainingId": "t8",
+      "sideA": [
+        "p03",
+        "p12"
+      ],
+      "sideB": [
+        "p14",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t8-m20",
+      "trainingId": "t8",
+      "sideA": [
+        "p03",
+        "p12"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t8-m21",
+      "trainingId": "t8",
+      "sideA": [
+        "p14",
+        "p08"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m1",
+      "trainingId": "t9",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p12",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m2",
+      "trainingId": "t9",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p04",
+        "p03"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m3",
+      "trainingId": "t9",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p10",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m4",
+      "trainingId": "t9",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p11",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m5",
+      "trainingId": "t9",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p14",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m6",
+      "trainingId": "t9",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m7",
+      "trainingId": "t9",
+      "sideA": [
+        "p12",
+        "p09"
+      ],
+      "sideB": [
+        "p04",
+        "p03"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m8",
+      "trainingId": "t9",
+      "sideA": [
+        "p12",
+        "p09"
+      ],
+      "sideB": [
+        "p10",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m9",
+      "trainingId": "t9",
+      "sideA": [
+        "p12",
+        "p09"
+      ],
+      "sideB": [
+        "p11",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m10",
+      "trainingId": "t9",
+      "sideA": [
+        "p12",
+        "p09"
+      ],
+      "sideB": [
+        "p14",
+        "p13"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m11",
+      "trainingId": "t9",
+      "sideA": [
+        "p12",
+        "p09"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m12",
+      "trainingId": "t9",
+      "sideA": [
+        "p04",
+        "p03"
+      ],
+      "sideB": [
+        "p10",
+        "p06"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m13",
+      "trainingId": "t9",
+      "sideA": [
+        "p04",
+        "p03"
+      ],
+      "sideB": [
+        "p11",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m14",
+      "trainingId": "t9",
+      "sideA": [
+        "p04",
+        "p03"
+      ],
+      "sideB": [
+        "p14",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m15",
+      "trainingId": "t9",
+      "sideA": [
+        "p04",
+        "p03"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t9-m16",
+      "trainingId": "t9",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p11",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m17",
+      "trainingId": "t9",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p14",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m18",
+      "trainingId": "t9",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m19",
+      "trainingId": "t9",
+      "sideA": [
+        "p11",
+        "p05"
+      ],
+      "sideB": [
+        "p14",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m20",
+      "trainingId": "t9",
+      "sideA": [
+        "p11",
+        "p05"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t9-m21",
+      "trainingId": "t9",
+      "sideA": [
+        "p14",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m1",
+      "trainingId": "t10",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p12",
+        "p03"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m2",
+      "trainingId": "t10",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p08",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m3",
+      "trainingId": "t10",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m4",
+      "trainingId": "t10",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p06",
+        "p14"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m5",
+      "trainingId": "t10",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p04",
+        "p13"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m6",
+      "trainingId": "t10",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m7",
+      "trainingId": "t10",
+      "sideA": [
+        "p12",
+        "p03"
+      ],
+      "sideB": [
+        "p08",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m8",
+      "trainingId": "t10",
+      "sideA": [
+        "p12",
+        "p03"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m9",
+      "trainingId": "t10",
+      "sideA": [
+        "p12",
+        "p03"
+      ],
+      "sideB": [
+        "p06",
+        "p14"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m10",
+      "trainingId": "t10",
+      "sideA": [
+        "p12",
+        "p03"
+      ],
+      "sideB": [
+        "p04",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m11",
+      "trainingId": "t10",
+      "sideA": [
+        "p12",
+        "p03"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m12",
+      "trainingId": "t10",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p09",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m13",
+      "trainingId": "t10",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p06",
+        "p14"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m14",
+      "trainingId": "t10",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p04",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m15",
+      "trainingId": "t10",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m16",
+      "trainingId": "t10",
+      "sideA": [
+        "p09",
+        "p07"
+      ],
+      "sideB": [
+        "p06",
+        "p14"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m17",
+      "trainingId": "t10",
+      "sideA": [
+        "p09",
+        "p07"
+      ],
+      "sideB": [
+        "p04",
+        "p13"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m18",
+      "trainingId": "t10",
+      "sideA": [
+        "p09",
+        "p07"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m19",
+      "trainingId": "t10",
+      "sideA": [
+        "p06",
+        "p14"
+      ],
+      "sideB": [
+        "p04",
+        "p13"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t10-m20",
+      "trainingId": "t10",
+      "sideA": [
+        "p06",
+        "p14"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t10-m21",
+      "trainingId": "t10",
+      "sideA": [
+        "p04",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t11-m1",
+      "trainingId": "t11",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p06",
+        "p10"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m2",
+      "trainingId": "t11",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p09",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m3",
+      "trainingId": "t11",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p03",
+        "p04"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t11-m4",
+      "trainingId": "t11",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p11",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m5",
+      "trainingId": "t11",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p07",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m6",
+      "trainingId": "t11",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m7",
+      "trainingId": "t11",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p09",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m8",
+      "trainingId": "t11",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p03",
+        "p04"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t11-m9",
+      "trainingId": "t11",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p11",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m10",
+      "trainingId": "t11",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p07",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t11-m11",
+      "trainingId": "t11",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m12",
+      "trainingId": "t11",
+      "sideA": [
+        "p09",
+        "p05"
+      ],
+      "sideB": [
+        "p03",
+        "p04"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m13",
+      "trainingId": "t11",
+      "sideA": [
+        "p09",
+        "p05"
+      ],
+      "sideB": [
+        "p11",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m14",
+      "trainingId": "t11",
+      "sideA": [
+        "p09",
+        "p05"
+      ],
+      "sideB": [
+        "p07",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t11-m15",
+      "trainingId": "t11",
+      "sideA": [
+        "p09",
+        "p05"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m16",
+      "trainingId": "t11",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p11",
+        "p08"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m17",
+      "trainingId": "t11",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p07",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m18",
+      "trainingId": "t11",
+      "sideA": [
+        "p03",
+        "p04"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t11-m19",
+      "trainingId": "t11",
+      "sideA": [
+        "p11",
+        "p08"
+      ],
+      "sideB": [
+        "p07",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m20",
+      "trainingId": "t11",
+      "sideA": [
+        "p11",
+        "p08"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t11-m21",
+      "trainingId": "t11",
+      "sideA": [
+        "p07",
+        "p12"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m1",
+      "trainingId": "t12",
+      "sideA": [
+        "p02",
+        "p03"
+      ],
+      "sideB": [
+        "p06",
+        "p10"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m2",
+      "trainingId": "t12",
+      "sideA": [
+        "p02",
+        "p03"
+      ],
+      "sideB": [
+        "p08",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m3",
+      "trainingId": "t12",
+      "sideA": [
+        "p02",
+        "p03"
+      ],
+      "sideB": [
+        "p04",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m4",
+      "trainingId": "t12",
+      "sideA": [
+        "p02",
+        "p03"
+      ],
+      "sideB": [
+        "p13",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m5",
+      "trainingId": "t12",
+      "sideA": [
+        "p02",
+        "p03"
+      ],
+      "sideB": [
+        "p11",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m6",
+      "trainingId": "t12",
+      "sideA": [
+        "p02",
+        "p03"
+      ],
+      "sideB": [
+        "p14",
+        "p15"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m7",
+      "trainingId": "t12",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p08",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m8",
+      "trainingId": "t12",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p04",
+        "p09"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m9",
+      "trainingId": "t12",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p13",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m10",
+      "trainingId": "t12",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p11",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m11",
+      "trainingId": "t12",
+      "sideA": [
+        "p06",
+        "p10"
+      ],
+      "sideB": [
+        "p14",
+        "p15"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m12",
+      "trainingId": "t12",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p04",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m13",
+      "trainingId": "t12",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p13",
+        "p07"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m14",
+      "trainingId": "t12",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p11",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m15",
+      "trainingId": "t12",
+      "sideA": [
+        "p08",
+        "p05"
+      ],
+      "sideB": [
+        "p14",
+        "p15"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m16",
+      "trainingId": "t12",
+      "sideA": [
+        "p04",
+        "p09"
+      ],
+      "sideB": [
+        "p13",
+        "p07"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m17",
+      "trainingId": "t12",
+      "sideA": [
+        "p04",
+        "p09"
+      ],
+      "sideB": [
+        "p11",
+        "p12"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m18",
+      "trainingId": "t12",
+      "sideA": [
+        "p04",
+        "p09"
+      ],
+      "sideB": [
+        "p14",
+        "p15"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t12-m19",
+      "trainingId": "t12",
+      "sideA": [
+        "p13",
+        "p07"
+      ],
+      "sideB": [
+        "p11",
+        "p12"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m20",
+      "trainingId": "t12",
+      "sideA": [
+        "p13",
+        "p07"
+      ],
+      "sideB": [
+        "p14",
+        "p15"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t12-m21",
+      "trainingId": "t12",
+      "sideA": [
+        "p11",
         "p12"
       ],
       "sideB": [
@@ -1176,41 +3444,275 @@
       "winner": "A"
     },
     {
-      "id": "t4-m19",
-      "trainingId": "t4",
+      "id": "t13-m1",
+      "trainingId": "t13",
       "sideA": [
-        "p07",
-        "p09"
+        "p01",
+        "p02"
       ],
       "sideB": [
         "p10",
+        "p06"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m2",
+      "trainingId": "t13",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p08",
         "p13"
       ],
       "winner": "A"
     },
     {
-      "id": "t4-m20",
-      "trainingId": "t4",
+      "id": "t13-m3",
+      "trainingId": "t13",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p14",
+        "p11"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m4",
+      "trainingId": "t13",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p12",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m5",
+      "trainingId": "t13",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p07",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m6",
+      "trainingId": "t13",
+      "sideA": [
+        "p01",
+        "p02"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m7",
+      "trainingId": "t13",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p08",
+        "p13"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m8",
+      "trainingId": "t13",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p14",
+        "p11"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m9",
+      "trainingId": "t13",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p12",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m10",
+      "trainingId": "t13",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p07",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m11",
+      "trainingId": "t13",
+      "sideA": [
+        "p10",
+        "p06"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m12",
+      "trainingId": "t13",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p14",
+        "p11"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m13",
+      "trainingId": "t13",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p12",
+        "p05"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m14",
+      "trainingId": "t13",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p07",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m15",
+      "trainingId": "t13",
+      "sideA": [
+        "p08",
+        "p13"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m16",
+      "trainingId": "t13",
+      "sideA": [
+        "p14",
+        "p11"
+      ],
+      "sideB": [
+        "p12",
+        "p05"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m17",
+      "trainingId": "t13",
+      "sideA": [
+        "p14",
+        "p11"
+      ],
+      "sideB": [
+        "p07",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m18",
+      "trainingId": "t13",
+      "sideA": [
+        "p14",
+        "p11"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "B"
+    },
+    {
+      "id": "t13-m19",
+      "trainingId": "t13",
+      "sideA": [
+        "p12",
+        "p05"
+      ],
+      "sideB": [
+        "p07",
+        "p09"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m20",
+      "trainingId": "t13",
+      "sideA": [
+        "p12",
+        "p05"
+      ],
+      "sideB": [
+        "p15",
+        "p16"
+      ],
+      "winner": "A"
+    },
+    {
+      "id": "t13-m21",
+      "trainingId": "t13",
       "sideA": [
         "p07",
         "p09"
       ],
       "sideB": [
-        "p14",
-        "p15"
-      ],
-      "winner": "B"
-    },
-    {
-      "id": "t4-m21",
-      "trainingId": "t4",
-      "sideA": [
-        "p10",
-        "p13"
-      ],
-      "sideB": [
-        "p14",
-        "p15"
+        "p15",
+        "p16"
       ],
       "winner": "A"
     }

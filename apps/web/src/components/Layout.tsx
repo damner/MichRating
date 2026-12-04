@@ -29,7 +29,6 @@ export function Layout({ children }: { children: ReactNode }) {
             <a href={href()} className="text-sm font-semibold tracking-tight text-slate-900">
               MichSport<span className="text-slate-400">:</span>Среда
             </a>
-            <span className="hidden text-xs text-slate-400 sm:inline">рейтинг секции</span>
           </div>
 
           <nav className="flex items-center gap-1 overflow-x-auto">

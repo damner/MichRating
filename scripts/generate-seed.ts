@@ -21,12 +21,13 @@ const roster: Array<{ name: string; rating: number }> = [
   { name: "Денис В", rating: 600 },
 ];
 
-const DATES = ["2026-11-11", "2026-11-18", "2026-11-25", "2026-12-02"];
-const WINDOWS = [0, 2, 4, 1];
+const FIRST_DATE = "2026-09-09";
+const WEEKS = 13;
+
 const PLAYERS_PER_TRAINING = 14;
 const ROUND_ROBIN_PAIRS = 7;
 const SEED = 20261203;
-const SEED_VERSION = "2026-12-04.1";
+const SEED_VERSION = "2026-12-04.2";
 
 function mulberry32(seed: number): () => number {
   let state = seed;
@@ -76,6 +77,13 @@ const matches: Array<{
   winner: "A" | "B";
 }> = [];
 
+const DATES: string[] = [];
+for (let week = 0; week < WEEKS; week += 1) {
+  const date = new Date(`${FIRST_DATE}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + week * 7);
+  DATES.push(date.toISOString().slice(0, 10));
+}
+
 DATES.forEach((date, trainingIndex) => {
   const trainingId = `t${trainingIndex + 1}`;
   trainings.push({
@@ -84,7 +92,7 @@ DATES.forEach((date, trainingIndex) => {
     createdAt: `${date}T20:${String(trainingIndex * 5).padStart(2, "0")}:00+03:00`,
   });
 
-  const offset = WINDOWS[trainingIndex] ?? 0;
+  const offset = (trainingIndex * 3) % players.length;
   const attending: typeof players = [];
   for (let i = 0; i < PLAYERS_PER_TRAINING; i += 1) {
     const player = players[(offset + i) % players.length];
